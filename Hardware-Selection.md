@@ -1,5 +1,3 @@
-# Hardware selection
-
 The DHT11 is a popular digital temperature and humidity sensor, known for its simplicity and cost-effectiveness. It provides accurate measurements of temperature within the range of 0-50°C and humidity levels from 20-90% with a basic digital signal output. It also has a low power consumption of 0.5mA when measuring and <100mA in standby. Ideal for simple weather monitoring and environment sensing projects, the DHT11 is widely used in DIY electronics and educational purposes due to its ease of integration with microcontrollers like Arduino and ESP32.
 
 ![DHT 11](https://github.com/user-attachments/assets/372a4c99-a5d8-493d-8863-e050f3cc82f8)
