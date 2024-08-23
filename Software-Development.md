@@ -231,7 +231,7 @@ The receiver device software is responsible for initializing the hardware compon
 
 6. **Logging**:
    - Events such as message saving, checksum mismatch, or unmatched network ID are logged.
-   - Logs include details like ```Node ID, Sequence Number, wake time, RSSI``.
+   - Logs include details like ```Node ID, Sequence Number, wake time, RSSI```.
 
 7. **Checksum Calculation (calculateChecksum)**:
    - The function computes a checksum by summing the ASCII values of all characters in the message.
