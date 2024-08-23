@@ -144,6 +144,7 @@ The device uses low-power sleep modes to conserve energy. It sleeps for approxim
 
 ### Troubleshooting
 
+- Compilation errors might be caused by not installing the correct libraries.
 - If sensors fail to initialize, the built-in LED will blink rapidly.
 - Enable `DEBUG` mode for verbose serial output to diagnose issues.
 - Ensure all connections are secure and the power supply is adequate.
@@ -255,6 +256,14 @@ Incorrect Network ID configuration can result in:
 3. Download and open the provided code on the Arduino IDE.
 4. Adjust any necessary parameters (e.g., NETWORK_ID, LORA_FREQUENCY).
 5. Upload the code to the esp32 devkit v1.
+
+### Troubleshooting
+
+- Compilation errors might be caused by not installing the correct libraries.
+- If peripherals fail to initialize, the built-in LED will blink rapidly.
+- Enable `LOGGING` mode for system to record logs.
+- Ensure all connections are secure and the power supply is adequate.
+- Verify that the LoRa frequency matches your regional regulations.
 
 ## Mobile Application
 
