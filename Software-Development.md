@@ -9,29 +9,37 @@ The Arduino IDE (Integrated Development Environment) is a user-friendly software
 To program the Arduino Pro Mini and ESP32 Dev Kit V1, the following board packages need to be installed via the **Board Manager** in the Arduino IDE:
 
 - Arduino AVR Boards by Arduino
-  ![Arduino AVR Boards](media/image9.png)
+
+ ![Arduino AVR Boards](https://github.com/user-attachments/assets/72a650ff-9e4a-4319-8dba-f8a0cd7b68c5)
 
 - [Esp32](https://github.com/espressif/arduino-esp32) by Espressif Systems
-  ![ESP32 Board Package](media/image18.png)
+
+ ![ESP32 Board Package](https://github.com/user-attachments/assets/e71b7032-8209-420f-bcea-22b747010e4c)
 
 ### Software Dependencies
 
 This project requires the following libraries:
 
 - [DHT sensor library for Arduino](https://www.arduino.cc/reference/en/libraries/dht-sensor-library/) by Adafruit
-  ![DHT Sensor Library](media/image12.png)
+
+  ![DHT library](https://github.com/user-attachments/assets/f4c748a9-18f1-4ac7-8953-6b88a0721740)
 
 - [Adafruit Unified Sensor](https://www.arduino.cc/reference/en/libraries/adafruit-unified-sensor/) by Adafruit
-  ![Adafruit Unified Sensor Library](media/image19.png)
+
+  ![Adafruit Unified Sensor Library](https://github.com/user-attachments/assets/6c47cd58-db15-4654-a960-b1ccdc9d6f34)
 
 - [BH1750](https://www.arduino.cc/reference/en/libraries/bh1750/) by Christopher Laws
-  ![BH1750 Library](media/image6.png)
+
+  ![BH1750 Library](https://github.com/user-attachments/assets/bee2e3e2-730e-4281-82bf-9bf57cb6390a)
 
 - [LowPower](https://github.com/rocketscream/Low-Power) by Rocket Scream Electronics
-  ![LowPower Library](media/image3.png)
+
+  ![LowPower Library](https://github.com/user-attachments/assets/073ea52e-8d17-406f-8899-8edd6e6db4f1)
 
 - [LoRa](https://www.arduino.cc/reference/en/libraries/lora/) by Sandeep Mistry
-  ![LoRa Library](media/image1.png)
+
+  ![LoRa Library](https://github.com/user-attachments/assets/ffa74a12-c58a-4806-b9b9-3e26391fa8a6)
+
 
 Ensure these are installed in your Arduino IDE before compiling the code.
 
@@ -103,7 +111,7 @@ Failure to change the `Network_ID` may result in:
 1. Interference with other sensor networks
 2. Inability to properly filter and process your sensor data
 
-![Network ID Configuration](media/image27.png)
+![Network ID Configuration](https://github.com/user-attachments/assets/1794fb03-952c-4631-9f23-4ffa94f5e1d0)
 
 ### Setup and Installation
 
@@ -148,9 +156,13 @@ The device uses low-power sleep modes to conserve energy. It sleeps for approxim
 - SPI library - inbuilt library
 - FS library - inbuilt library
 - [RTCLib library](https://www.arduino.cc/reference/en/libraries/rtclib/) by Adafruit
-  ![RTCLib Library](media/image7.png)
+
+  ![RTCLib Library](https://github.com/user-attachments/assets/689850a7-30d1-445a-8659-884c6beb728b)
+
 - [LoRa library](https://www.arduino.cc/reference/en/libraries/lora/) by Sandeep Mistry
-  ![LoRa Library](media/image1.png)
+
+  ![LoRa Library](https://github.com/user-attachments/assets/ffa74a12-c58a-4806-b9b9-3e26391fa8a6)
+
 - SPIFFS library - inbuilt library
 - BLE Libraries (BLEDevice.h, BLEServer.h, BLEUtils.h, BLE2902.h) - inbuilt library
 
@@ -234,7 +246,7 @@ Incorrect Network ID configuration can result in:
 1. Interference with other sensor networks.
 2. Inability to properly filter and process your sensor data.
 
-![Network ID Configuration](media/image13.png)
+![Network id config](https://github.com/user-attachments/assets/ea9fbce8-4fb4-44a9-9130-286791859b2c)
 
 ### Setup and Installation
 
@@ -255,7 +267,7 @@ The mobile app is built using flutter and it's designed for managing and monitor
 - Welcomes users to the Garden app
 - Provides a button to connect a receiver device
 
-![Landing Page](media/image28.png)
+![LoRa Library](https://github.com/user-attachments/assets/ffa74a12-c58a-4806-b9b9-3e26391fa8a6)](https://github.com/user-attachments/assets/e7d166c5-5df3-4df2-af04-bab9a87fe64c)
 
 #### 2. Receivers Management
 
@@ -263,8 +275,8 @@ The mobile app is built using flutter and it's designed for managing and monitor
 - Allows users to edit receiver names
 - Implements a refresh mechanism to update the list
 
-![Receivers Management](media/image16.png)
-![Edit Receiver](media/image37.png)
+![Receivers Management](https://github.com/user-attachments/assets/a1cd86a1-0004-4b22-b25b-37bba59ee392)
+![Edit Receiver Name](https://github.com/user-attachments/assets/7efd0734-ff45-4e81-867c-738c1c9fbc12)
 
 #### 3. Device Scanning
 
@@ -272,7 +284,7 @@ The mobile app is built using flutter and it's designed for managing and monitor
 - Filters devices based on a specific service UUID
 - Allows users to add new devices to the system
 
-![Device Scanning](media/image5.png)
+![Device Scanning](https://github.com/user-attachments/assets/d0ea0251-90b9-4f15-a748-2604ac2af484)
 
 #### 4. Sensors Overview
 
@@ -280,7 +292,7 @@ The mobile app is built using flutter and it's designed for managing and monitor
 - Implements a dropdown to select the current receiver
 - Displays a sync card (used to sync data from a receiver device)
 
-![Sensors Overview](media/image20.png)
+![Sensors Overview](https://github.com/user-attachments/assets/0b343c0c-4954-48e3-9473-7126248ddb4f)
 
 #### 5. Sensor Detail View
 
@@ -289,8 +301,8 @@ The mobile app is built using flutter and it's designed for managing and monitor
 - Allows users to edit sensor name and description
 - Implements time range selection for data viewing (24h, 7d, 30d, custom)
 
-![Sensor Detail View](media/image34.png)
-![Sensor Data Graph](media/image4.png)
+![Sensor Detail View](https://github.com/user-attachments/assets/c00392ac-648e-4994-9055-498126fe2f8a)
+![Date selection](https://github.com/user-attachments/assets/5df68d67-a216-4c4f-bc11-6759b3991d5f)
 
 ### Key Features
 
