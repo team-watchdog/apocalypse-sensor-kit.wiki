@@ -3,4 +3,4 @@
 3. [Hardware Setup](https://github.com/team-watchdog/apocalypse-sensor-kit/wiki/Hardware-Setup)
 4. [Software Development](https://github.com/team-watchdog/apocalypse-sensor-kit/wiki/Software-Development)
 5. [Installation and Deployment](https://github.com/team-watchdog/apocalypse-sensor-kit/wiki/Installation-and-Deployment)
-6. [Maintenance and Troubleshooting](https://github.com/team-watchdog/apocalypse-sensor-kit/wiki/Maintainance-and-Troubleshooting)
+6. [Maintenance and Troubleshooting](https://github.com/team-watchdog/apocalypse-sensor-kit/wiki/Maintenance-and-Troubleshooting)
