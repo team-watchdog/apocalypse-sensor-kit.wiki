@@ -114,14 +114,14 @@ PVC Pipe Stand:
 - Measure and mark 2" from one end of the pipe, then mark 5 levels with approximately 1" gaps between each level.
 - Drill 4 holes at each marked level (each hole approximately 4 mm in diameter) to ensure proper airflow through the DHT11 sensor for accurate humidity and temperature measurements
 
-![PVC Pipe Stand](media/image23.png)
+![PVC stand pipe](https://github.com/user-attachments/assets/51d06122-838d-49c5-be08-1414826c1998)
 
 ### Preparing the Body
 
 1. The 3.5" to 2" reduction socket is fitted to the 3.5" pipe.
 2. Use hot glue to seal any gaps at this joint to waterproof the setup.
 
-![Enclosure Body Preparation](media/image17.png)
+![Enclosure body](https://github.com/user-attachments/assets/93f4ac48-6913-430c-a09e-74e1dd07e8b1)
 
 ### Assembly
 
@@ -180,6 +180,6 @@ The **ESP32 Dev Kit V1** is a powerful and versatile development board based on 
 - SDA: GPIO 21 (default)
 - SCL: GPIO 22 (default)
 
-![Receiver Device Circuit](media/image41.jpg)
+![Receiver Device Circuit](https://github.com/user-attachments/assets/abac376d-c902-4a1b-b522-073a57d856ec)
 
-![Receiver Device Schematic](media/image31.png)
+![Receiver Device Actual Picture](https://github.com/user-attachments/assets/27736ea6-e325-473c-9868-65d3b2fe4741)
