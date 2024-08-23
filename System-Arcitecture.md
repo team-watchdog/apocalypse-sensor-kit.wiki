@@ -1,5 +1,3 @@
-# System Architecture
-
 ## Overview of the sensor network
 
 The sensor network is based on a three-component architecture:
