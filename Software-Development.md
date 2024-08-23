@@ -267,7 +267,7 @@ The mobile app is built using flutter and it's designed for managing and monitor
 - Welcomes users to the Garden app
 - Provides a button to connect a receiver device
 
-![LoRa Library](https://github.com/user-attachments/assets/ffa74a12-c58a-4806-b9b9-3e26391fa8a6)](https://github.com/user-attachments/assets/e7d166c5-5df3-4df2-af04-bab9a87fe64c)
+![Landing Page](https://github.com/user-attachments/assets/0b7c7077-4561-4429-a4b4-fac664d34dd8)
 
 #### 2. Receivers Management
 
@@ -275,7 +275,7 @@ The mobile app is built using flutter and it's designed for managing and monitor
 - Allows users to edit receiver names
 - Implements a refresh mechanism to update the list
 
-![Receivers Management](https://github.com/user-attachments/assets/a1cd86a1-0004-4b22-b25b-37bba59ee392)
+![Receivers Management](https://github.com/user-attachments/assets/e59cca6f-ad35-46ed-b4cd-4b91b43ab913)
 ![Edit Receiver Name](https://github.com/user-attachments/assets/7efd0734-ff45-4e81-867c-738c1c9fbc12)
 
 #### 3. Device Scanning
