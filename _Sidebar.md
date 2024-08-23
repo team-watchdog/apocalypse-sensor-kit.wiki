@@ -1,7 +1,18 @@
-1. [Home](https://github.com/team-watchdog/apocalypse-sensor-kit/wiki/Home)
-2. [System Architecture](https://github.com/team-watchdog/apocalypse-sensor-kit/wiki/System-Arcitecture)
-3. [Hardware Selection](https://github.com/team-watchdog/apocalypse-sensor-kit/wiki/Hardware-Selection)
-4. [Hardware Setup](https://github.com/team-watchdog/apocalypse-sensor-kit/wiki/Hardware-Setup)
-5. [Software Development](https://github.com/team-watchdog/apocalypse-sensor-kit/wiki/Software-Development)
-6. [Installation and Deployment](https://github.com/team-watchdog/apocalypse-sensor-kit/wiki/Installation-and-Deployment)
-7. [Maintenance and Troubleshooting](https://github.com/team-watchdog/apocalypse-sensor-kit/wiki/Maintenance-and-Troubleshooting)
+# [Apocalypse Sensor Kit](Home)
+
+## Getting Started
+* [Home](Home)
+* [System Architecture](System-Architecture)
+
+## Build Guide
+* [Hardware Selection](Hardware-Selection)
+* [Hardware Setup](Hardware-Setup)
+* [Software Development](Software-Development)
+
+## Usage
+* [Installation and Deployment](Installation-and-Deployment)
+* [Maintenance and Troubleshooting](Maintenance-and-Troubleshooting)
+
+## Project Info
+* [Contributing](Contributing)
+* [License](License)
