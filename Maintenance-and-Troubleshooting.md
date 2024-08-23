@@ -6,6 +6,8 @@ Most of the components of the sensor modules are protected inside its weatherpro
 
 The sensor modules are designed to consume as little power as possible. Hence the sensor modules are able run on battery for around two months without any recharging by the solar panels. This property will allow the sensor modules to survive long rainy seasons without running out of battery.
 
+The hot glue seals used on the sensor module can weaken over time. Check and refill if you spot any gaps in the seals.
+
 ### Receiver device
 
 The command line interface provided via the serial monitor presents a very useful troubleshooting tool.
