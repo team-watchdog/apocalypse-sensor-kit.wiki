@@ -51,4 +51,6 @@ The MCP1700T-3302E/TT is a low-dropout (LDO) voltage regulator designed to provi
 
 ![MCP1700](https://github.com/user-attachments/assets/f871d370-dc30-4d06-bddf-78290ff1602d)
 
-Enclosures for the sensor modules can be made with anything from ice cream tubs and waterproof electrical enclosures to PVC pipes.
+Perforated board, also known as a perfboard, is a type of circuit board used for prototyping electronic circuits. It is a flat board with a grid of holes, typically spaced 0.1 inches apart, where components can be mounted and soldered. Each hole is surrounded by a copper pad to which electronic components can be soldered, allowing for custom circuit layouts without the need for a printed circuit board (PCB). Perfboards are ideal for creating and testing circuit designs, as they provide flexibility in component placement and connections, making them a popular choice for DIY electronics projects and prototyping.
+
+![perfboard](https://github.com/user-attachments/assets/1f2147f9-4e6a-4317-b4d4-a5ea48ba7334)
