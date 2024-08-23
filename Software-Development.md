@@ -10,11 +10,11 @@ To program the Arduino Pro Mini and ESP32 Dev Kit V1, the following board packag
 
 - Arduino AVR Boards by Arduino
 
- ![Arduino AVR Boards](https://github.com/user-attachments/assets/72a650ff-9e4a-4319-8dba-f8a0cd7b68c5)
+  ![Arduino AVR Boards](https://github.com/user-attachments/assets/72a650ff-9e4a-4319-8dba-f8a0cd7b68c5)
 
 - [Esp32](https://github.com/espressif/arduino-esp32) by Espressif Systems
 
- ![ESP32 Board Package](https://github.com/user-attachments/assets/e71b7032-8209-420f-bcea-22b747010e4c)
+  ![ESP32 Board Package](https://github.com/user-attachments/assets/e71b7032-8209-420f-bcea-22b747010e4c)
 
 ### Software Dependencies
 
@@ -267,7 +267,7 @@ The mobile app is built using flutter and it's designed for managing and monitor
 - Welcomes users to the Garden app
 - Provides a button to connect a receiver device
 
-![Landing Page](https://github.com/user-attachments/assets/0b7c7077-4561-4429-a4b4-fac664d34dd8)
+<img src="https://github.com/user-attachments/assets/0b7c7077-4561-4429-a4b4-fac664d34dd8" alt="Landing Page" width="25%">
 
 #### 2. Receivers Management
 
@@ -275,8 +275,10 @@ The mobile app is built using flutter and it's designed for managing and monitor
 - Allows users to edit receiver names
 - Implements a refresh mechanism to update the list
 
-![Receivers Management](https://github.com/user-attachments/assets/e59cca6f-ad35-46ed-b4cd-4b91b43ab913)
-![Edit Receiver Name](https://github.com/user-attachments/assets/7efd0734-ff45-4e81-867c-738c1c9fbc12)
+<p>
+<img src="https://github.com/user-attachments/assets/e59cca6f-ad35-46ed-b4cd-4b91b43ab913" alt="Receivers Management" width="25%">
+<img src="https://github.com/user-attachments/assets/7efd0734-ff45-4e81-867c-738c1c9fbc12" alt="Edit Receiver Name" width="25%">
+</p>
 
 #### 3. Device Scanning
 
@@ -284,7 +286,7 @@ The mobile app is built using flutter and it's designed for managing and monitor
 - Filters devices based on a specific service UUID
 - Allows users to add new devices to the system
 
-![Device Scanning](https://github.com/user-attachments/assets/d0ea0251-90b9-4f15-a748-2604ac2af484)
+<img src="https://github.com/user-attachments/assets/d0ea0251-90b9-4f15-a748-2604ac2af484" alt="Device Scanning" width="25%">
 
 #### 4. Sensors Overview
 
@@ -292,7 +294,7 @@ The mobile app is built using flutter and it's designed for managing and monitor
 - Implements a dropdown to select the current receiver
 - Displays a sync card (used to sync data from a receiver device)
 
-![Sensors Overview](https://github.com/user-attachments/assets/0b343c0c-4954-48e3-9473-7126248ddb4f)
+<img src="https://github.com/user-attachments/assets/0b343c0c-4954-48e3-9473-7126248ddb4f" alt="Sensors Overview" width="25%">
 
 #### 5. Sensor Detail View
 
@@ -301,8 +303,10 @@ The mobile app is built using flutter and it's designed for managing and monitor
 - Allows users to edit sensor name and description
 - Implements time range selection for data viewing (24h, 7d, 30d, custom)
 
-![Sensor Detail View](https://github.com/user-attachments/assets/c00392ac-648e-4994-9055-498126fe2f8a)
-![Date selection](https://github.com/user-attachments/assets/5df68d67-a216-4c4f-bc11-6759b3991d5f)
+<p>
+<img src="https://github.com/user-attachments/assets/c00392ac-648e-4994-9055-498126fe2f8a" alt="Sensor Detail View" width="25%">
+<img src="https://github.com/user-attachments/assets/5df68d67-a216-4c4f-bc11-6759b3991d5f" alt="Date selection" width="25%">
+</p>
 
 ### Key Features
 
