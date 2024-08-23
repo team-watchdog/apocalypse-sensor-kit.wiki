@@ -1,0 +1,323 @@
+## Sensor module software
+
+### Development tool
+
+All firmware developments used in this project is done on the [Arduino IDE](https://www.arduino.cc/en/software).
+
+The Arduino IDE (Integrated Development Environment) is a user-friendly software platform used for writing, compiling, and uploading code to Arduino microcontroller boards. It supports C and C++ programming languages and includes a vast library of pre-written code and functions, making it accessible for beginners and powerful enough for advanced users. The IDE provides a simple interface for code development, debugging, and serial communication with the board. It's widely used in educational, hobbyist, and professional projects, enabling quick prototyping and development of electronics and embedded systems.
+
+To program the Arduino Pro Mini and ESP32 Dev Kit V1, the following board packages need to be installed via the **Board Manager** in the Arduino IDE:
+
+- Arduino AVR Boards by Arduino
+  ![Arduino AVR Boards](media/image9.png)
+
+- [Esp32](https://github.com/espressif/arduino-esp32) by Espressif Systems
+  ![ESP32 Board Package](media/image18.png)
+
+### Software Dependencies
+
+This project requires the following libraries:
+
+- [DHT sensor library for Arduino](https://www.arduino.cc/reference/en/libraries/dht-sensor-library/) by Adafruit
+  ![DHT Sensor Library](media/image12.png)
+
+- [Adafruit Unified Sensor](https://www.arduino.cc/reference/en/libraries/adafruit-unified-sensor/) by Adafruit
+  ![Adafruit Unified Sensor Library](media/image19.png)
+
+- [BH1750](https://www.arduino.cc/reference/en/libraries/bh1750/) by Christopher Laws
+  ![BH1750 Library](media/image6.png)
+
+- [LowPower](https://github.com/rocketscream/Low-Power) by Rocket Scream Electronics
+  ![LowPower Library](media/image3.png)
+
+- [LoRa](https://www.arduino.cc/reference/en/libraries/lora/) by Sandeep Mistry
+  ![LoRa Library](media/image1.png)
+
+Ensure these are installed in your Arduino IDE before compiling the code.
+
+### Pin Configuration
+
+- DHT11 sensor: Pin 8
+- Soil moisture sensor data: Pin A0
+- Soil moisture sensor power: Pin 7
+- Battery voltage measurement: Pin A1
+- BH1750 sensor: I2C pins
+- LoRa module: SPI pins
+
+### Functionality
+
+1. The device initializes all sensors and the LoRa module.
+2. It generates or retrieves a unique ID for the node.
+3. BH1750 sensor is initiated in `ONE_TIME_HIGH_RES_MODE` for it to work in the lowest power consumption setting.
+4. Soil moisture sensor is disconnected from power via a transistor to prevent unnecessary power draw.
+5. It then enters a loop of:
+   - Waking up and reinitializing LoRa
+   - Reading sensor data
+   - Transmitting data via LoRa
+   - Entering a low-power sleep mode
+
+### Message Format
+
+The LoRa message is formatted as follows:
+```
+##NETWORK_ID@ENVSENSOR@NODE_ID:SEQUENCE:TIMESTAMP@TEMP;HUMIDITY;LIGHT;SOIL@BATTERY@CHECKSUM$$
+```
+
+- ##: Start delimiter
+- `NETWORK_ID`: Identifier for the network (e.g., "WD")
+- `ENVSENSOR`: Message type identifier
+- `NODE_ID`: Unique identifier for this sensor node
+- `SEQUENCE`: Message sequence number
+- `TIMESTAMP`: Current timestamp (milliseconds since boot)
+- `TEMP`: Temperature reading (°C)
+- `HUMIDITY`: Humidity reading (%)
+- `LIGHT`: Light intensity (lux)
+- `SOIL`: Soil moisture reading (V)
+- `BATTERY`: Battery voltage (V)
+- `CHECKSUM`: Hexadecimal checksum of the message
+- $$: End delimiter
+
+Example:
+```
+##WD@ENVSENSOR@0002:10:5000@24.50;53.20;216.33;0.89@3.70@a08$$
+```
+
+To parse this message:
+
+1. Split the message by `@` characters
+2. Further split the third part (after ENVSENSOR) by `:` to get node info
+3. Split the fourth part by `;` to get environmental sensor readings
+4. The fifth part contains the battery voltage
+5. Everything between `##` and `$$` should be used to verify the checksum
+
+### IMPORTANT: Network ID Configuration
+
+The Network ID is a crucial parameter that MUST be customized for your specific implementation. It serves as a filter for the receiver device to process only messages from sensors within its group.
+
+- You MUST change the `NETWORK_ID` in the code to a unique, short identifier for your sensor network.
+- Keep the Network ID as short as possible (e.g., "A1", "B2") to minimize transmission length.
+- Ensure all sensors in your network and the corresponding receiver use the same `Network_ID`.
+
+Failure to change the `Network_ID` may result in:
+
+1. Interference with other sensor networks
+2. Inability to properly filter and process your sensor data
+
+![Network ID Configuration](media/image27.png)
+
+### Setup and Installation
+
+1. Connect all sensors and the LoRa module to the Arduino board according to the pin configuration.
+2. Install all required libraries in the Arduino IDE.
+3. Copy the provided code into the Arduino IDE.
+4. Adjust any necessary parameters (e.g., `NETWORK_ID`,`LORA_FREQUENCY`).
+5. Upload the code to the Arduino board.
+
+### Unique ID Generation
+
+The device generates a unique 5-digit ID for each node, which is stored in EEPROM:
+
+- On the first run, it generates a random ID based on sensor readings and analog noise.
+- The ID is stored in EEPROM and reused on subsequent boots.
+- This ensures each node has a persistent, unique identifier.
+
+### Power Management
+
+The device uses low-power sleep modes to conserve energy. It sleeps for approximately 15 minutes between readings (adjustable via `SLEEP_CYCLES`).
+
+### Setup and Installation
+
+1. Build the circuit according to the given schematic.
+2. Install all required libraries in the Arduino IDE.
+3. Download and open the provided code on the Arduino IDE.
+4. Adjust any necessary parameters (e.g., `NETWORK_ID`, `LORA_FREQUENCY`).
+5. Connect the TTL converter to the Arduino Pro Mini.
+6. Upload the code to the Arduino Pro Mini.
+
+### Troubleshooting
+
+- If sensors fail to initialize, the built-in LED will blink rapidly.
+- Enable `DEBUG` mode for verbose serial output to diagnose issues.
+- Ensure all connections are secure and the power supply is adequate.
+- Verify that the LoRa frequency matches your regional regulations.
+
+## Receiver Device Software
+
+### Software dependencies
+
+- SPI library - inbuilt library
+- FS library - inbuilt library
+- [RTCLib library](https://www.arduino.cc/reference/en/libraries/rtclib/) by Adafruit
+  ![RTCLib Library](media/image7.png)
+- [LoRa library](https://www.arduino.cc/reference/en/libraries/lora/) by Sandeep Mistry
+  ![LoRa Library](media/image1.png)
+- SPIFFS library - inbuilt library
+- BLE Libraries (BLEDevice.h, BLEServer.h, BLEUtils.h, BLE2902.h) - inbuilt library
+
+### Pin Configuration
+
+- LoRa module: SPI pins (ss - 5, rst - 14, dio0 - 4)
+- RTC module: I2C pins
+
+### Functionality
+
+The receiver device software is responsible for initializing the hardware components, handling incoming data, and providing a command-line interface (CLI) for interaction.
+
+1. **Initialization:**
+   The device initializes the RTC, BLE and LoRa module.
+
+2. **BLE Initialization:**
+   - A BLE service is created.
+   - Under this service:
+     - A read-only characteristic is created for reading the latest file name in the /data folder.
+     - A read/write characteristic is created to allow a connected BLE device to write the file name it wants to read and read that file line by line.
+
+3. **Task Management:**
+   FreeRTOS tasks are created for BLE services and LoRa services to run concurrently without task congestion.
+
+4. **Command Line Interface (CLI):**
+   The CLI provides the following functionalities:
+   - List all files and directories in the current directory
+   - Read specific files (data files and log files)
+   - Delete specific files
+   - List all files in a specific directory
+   - Show total and used capacity of SPI flash
+   - Show used capacity in bytes and as a percentage
+   - Set the RTC time
+   - Set the RTC date
+   - Display the current date and time
+   - Show the command catalog
+
+### Data Handling
+
+1. **Receiving and Processing Data (LoRa Services):**
+   - Upon receiving a packet, the message is read character by character and stored in the receivedMessage string.
+   - Specific parts of the message, such as the network ID and checksum, are extracted and validated.
+
+2. **Message Validation**:
+   - The code looks for specific delimiters (`##` and `@`) to locate the network ID.
+   - If the network ID matches the expected `NETWORK_ID`, the message is processed; otherwise, it is discarded.
+
+3. **Checksum Validation**:
+   - If the network ID matches, the code extracts the message portion for checksum calculation.
+   - The calculated checksum is compared with the checksum in the received message. If they match, the message is valid; otherwise, it is discarded.
+
+4. **Parsing the Message (parseLoRaMessage)**:
+   - The function extracts various data fields:
+     - Network ID
+     - Node ID
+     - Sequence Number
+     - Timestamp (wake time of the sensor module)
+     - Sensor Readings (temperature, humidity, light, soil moisture)
+     - Battery Voltage
+     - Checksum
+
+5. **Data Storage**:
+   - Valid messages are processed and stored in SPIFFS (SPI Flash File System) storage.
+   - Data is stored in the format: ```nodeID,batteryVoltage,temperature,humidity,light,soilMoisture,unixtime```(received time).
+   - The file path is determined by the UNIX timestamp of the start of the current day.
+
+6. **Logging**:
+   - Events such as message saving, checksum mismatch, or unmatched network ID are logged.
+   - Logs include details like ```Node ID, Sequence Number, wake time, RSSI``.
+
+7. **Checksum Calculation (calculateChecksum)**:
+   - The function computes a checksum by summing the ASCII values of all characters in the message.
+   - This ensures the integrity of the received message.
+
+### Important: Network ID Configuration
+
+Ensure the Network ID on the receiver device matches the Network ID on the sensor module.
+
+Incorrect Network ID configuration can result in:
+
+1. Interference with other sensor networks.
+2. Inability to properly filter and process your sensor data.
+
+![Network ID Configuration](media/image13.png)
+
+### Setup and Installation
+
+1. Connect the RTC and LoRa module to the esp32 dev kit v1.
+2. Install all required libraries in the Arduino IDE.
+3. Download and open the provided code on the Arduino IDE.
+4. Adjust any necessary parameters (e.g., NETWORK_ID, LORA_FREQUENCY).
+5. Upload the code to the esp32 devkit v1.
+
+## Mobile Application
+
+The mobile app is built using flutter and it's designed for managing and monitoring garden sensors through Bluetooth connectivity. It allows users to connect to receiver devices, scan for and add sensor nodes, view sensor data, and analyze sensor readings over time.
+
+### Key Components
+
+#### 1. Landing Page
+
+- Welcomes users to the Garden app
+- Provides a button to connect a receiver device
+
+![Landing Page](media/image28.png)
+
+#### 2. Receivers Management
+
+- Displays a list of connected receiver devices
+- Allows users to edit receiver names
+- Implements a refresh mechanism to update the list
+
+![Receivers Management](media/image16.png)
+![Edit Receiver](media/image37.png)
+
+#### 3. Device Scanning
+
+- Scans for available Bluetooth devices
+- Filters devices based on a specific service UUID
+- Allows users to add new devices to the system
+
+![Device Scanning](media/image5.png)
+
+#### 4. Sensors Overview
+
+- Shows a list of connected sensor nodes
+- Implements a dropdown to select the current receiver
+- Displays a sync card (used to sync data from a receiver device)
+
+![Sensors Overview](media/image20.png)
+
+#### 5. Sensor Detail View
+
+- Provides detailed information about a specific sensor node
+- Displays graphs of sensor data over time
+- Allows users to edit sensor name and description
+- Implements time range selection for data viewing (24h, 7d, 30d, custom)
+
+![Sensor Detail View](media/image34.png)
+![Sensor Data Graph](media/image4.png)
+
+### Key Features
+
+1. Bluetooth device scanning and connection
+2. CRUD operations for receivers and sensor nodes
+3. Data visualization through graphs
+4. Time-based data filtering
+5. Editable device information
+
+### Data Management
+
+- Uses DAO (Data Access Object) pattern for data operations
+- Implements separate DAOs for receivers, nodes, and sensor data
+- Utilizes SQLite database (implied by DAO structure)
+
+### UI Components
+
+- Custom widgets like `SensorCard`, `GraphCard`, and `SyncCard`.
+- Implements a side menu for navigation.
+- Uses Material Design components and custom styling.
+
+### Bluetooth Low Energy Integration
+
+- Utilizes the `flutter_blue_plus` package for BLE operations.
+- Implements scanning, connecting, and service discovery for BLE devices.
+
+### Data Visualization
+
+- Uses custom `GraphData` and `GraphInterval` models for data representation.
+- Implements dynamic graph generation based on selected time ranges.
