@@ -15,4 +15,4 @@
 
 ## Project Info
 * [Contributing](Contributing)
-* [License](License)
+* [License](https://github.com/team-watchdog/apocalypse-sensor-kit/blob/main/LICENSE)
