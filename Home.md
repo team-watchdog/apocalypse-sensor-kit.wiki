@@ -14,24 +14,24 @@ This wiki contains detailed information about the components we used, instructio
 
 ## Wiki Contents
 
-1. [Home](https://github.com/team-watchdog/apocalypse-sensor-kit/wiki/Home)
-2. [System Architecture](https://github.com/team-watchdog/apocalypse-sensor-kit/wiki/System-Arcitecture)
-3. [Hardware Selection](https://github.com/team-watchdog/apocalypse-sensor-kit/wiki/Hardware-Selection)
-4. [Hardware Setup](https://github.com/team-watchdog/apocalypse-sensor-kit/wiki/Hardware-Setup)
-5. [Software Development](https://github.com/team-watchdog/apocalypse-sensor-kit/wiki/Software-Development)
-6. [Installation and Deployment](https://github.com/team-watchdog/apocalypse-sensor-kit/wiki/Installation-and-Deployment)
-7. [Maintenance and Troubleshooting](https://github.com/team-watchdog/apocalypse-sensor-kit/wiki/Maintenance-and-Troubleshooting)
+1. [Home](Home)
+2. [System Architecture](System-Architecture)
+3. [Hardware Selection](Hardware-Selection)
+4. [Hardware Setup](Hardware-Setup)
+5. [Software Development](Software-Development)
+6. [Installation and Deployment](Installation-and-Deployment)
+7. [Maintenance and Troubleshooting](Maintenance-and-Troubleshooting)
 
 ## Getting Started
 
 To begin with the Apocalypse Sensor Kit:
 
-1. Start by reviewing the [System Architecture](https://github.com/team-watchdog/apocalypse-sensor-kit/wiki/System-Arcitecture) to understand the overall design.
-2. Check the [Hardware Selection](https://github.com/team-watchdog/apocalypse-sensor-kit/wiki/Hardware-Selection) page for a list of required components.
-3. Follow the [Hardware Setup](https://github.com/team-watchdog/apocalypse-sensor-kit/wiki/Hardware-Setup) guide to assemble your sensor modules and receiver.
-4. Refer to the [Software Development](https://github.com/team-watchdog/apocalypse-sensor-kit/wiki/Software-Development) section to set up and customize the firmware and mobile application.
-5. Use the [Installation and Deployment](https://github.com/team-watchdog/apocalypse-sensor-kit/wiki/Installation-and-Deployment) guide to set up your sensor network.
-6. Consult the [Maintenance and Troubleshooting](https://github.com/team-watchdog/apocalypse-sensor-kit/wiki/Maintenance-and-Troubleshooting) page for ongoing care and problem-solving.
+1. Start by reviewing the [System Architecture](System-Architecture) to understand the overall design.
+2. Check the [Hardware Selection](Hardware-Selection) page for a list of required components.
+3. Follow the [Hardware Setup](Hardware-Setup) guide to assemble your sensor modules and receiver.
+4. Refer to the [Software Development](Software-Development) section to set up and customize the firmware and mobile application.
+5. Use the [Installation and Deployment](Installation-and-Deployment) guide to set up your sensor network.
+6. Consult the [Maintenance and Troubleshooting](Maintenance-and-Troubleshooting) page for ongoing care and problem-solving.
 
 ## Contributing
 
@@ -39,4 +39,4 @@ We welcome contributions to the Apocalypse Sensor Kit project! If you have ideas
 
 ## License
 
-This project is released under the [MIT License](https://github.com/team-watchdog/apocalypse-sensor-kit/wiki/Home/LICENSE).
+This project is released under the [MIT License](https://github.com/team-watchdog/apocalypse-sensor-kit/blob/main/LICENSE).
