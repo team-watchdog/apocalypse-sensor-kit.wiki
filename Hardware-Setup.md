@@ -37,11 +37,15 @@ The **Arduino Pro Mini 3.3V 8MHz** development board is an ideal choice for this
 
 - **Onboard Voltage Regulator and Power LED:** The onboard voltage regulator has a quiescent current rating that impacts overall power efficiency. To optimize power usage, both the voltage regulator and the power LED should be physically removed from the board.
 
-![Arduino pro mini](https://github.com/user-attachments/assets/2fa0b5e3-50f2-46c9-b6ca-607e1382b64c)
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/2fa0b5e3-50f2-46c9-b6ca-607e1382b64c" alt="Arduino pro mini" width="50%">
+</p>
 
 - **Replacement Voltage Regulator:** After removing the onboard regulator, the **MCP1700T-3302E/TT** low dropout (LDO) voltage regulator is used. This regulator has a low quiescent current, making it more efficient for battery-powered applications. The LDO is stabilized with 1uF ceramic capacitors across its input and output.
 
-![Arduino Pro mini with component removed](https://github.com/user-attachments/assets/8ecaa3ce-d06a-4d0e-b3ec-6ba3b175db19)
+<p align="center">
+<img src="https://github.com/user-attachments/assets/8ecaa3ce-d06a-4d0e-b3ec-6ba3b175db19" alt="Arduino Pro mini with component" width="50%">
+</p>
 
 ### Sensor Connections
 
@@ -91,8 +95,10 @@ Hence the enclosure was built using the below material which are easily findable
 - Drill a small hole in the cap to accommodate the wires for the dome-shaped light intensity sensor.
 - Mount the light intensity sensor on the cap by securing it with hot glue, ensuring there are no gaps between the sensor and the end cap to maintain waterproofing.
 
-![Endcap](https://github.com/user-attachments/assets/516e8ce8-bb38-4ba2-8df1-07967ffe896a)
-![Endcap](https://github.com/user-attachments/assets/c05ea428-96ab-4d97-b6ba-ff778b959443)
+<p align="center">
+<img src="https://github.com/user-attachments/assets/516e8ce8-bb38-4ba2-8df1-07967ffe896a" alt="Endcap" width="49%">
+<img src="https://github.com/user-attachments/assets/c05ea428-96ab-4d97-b6ba-ff778b959443" alt="Endcap" width="49%">
+</p>
 
 ### Preparing the Plywood Piece
 
@@ -103,8 +109,10 @@ Hence the enclosure was built using the below material which are easily findable
 - Drill additional holes to secure the battery and charging circuit.
 - Use zip ties to fasten the battery and charging circuit to the plywood. AVOID DRILLING HOLES IN THE BATTERY OR DAMAGING IT IN ANY WAY.
 
-![Secure to plywood piece](https://github.com/user-attachments/assets/79daed30-1f5b-44d8-a08a-f509366f224f)
-![Secure to plywood piece rear picture](https://github.com/user-attachments/assets/655710d7-4dd3-4d5c-afd9-e30ecc5e7be5)
+<p align="center">
+<img src="https://github.com/user-attachments/assets/79daed30-1f5b-44d8-a08a-f509366f224f" alt="Secure to plywood piece" width="49%">
+<img src="https://github.com/user-attachments/assets/655710d7-4dd3-4d5c-afd9-e30ecc5e7be5" alt="Secure to plywood piece rear picture" width="49%">
+</p>
 
 ### Preparing the Stand
 
