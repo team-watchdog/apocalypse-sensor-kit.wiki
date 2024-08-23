@@ -256,6 +256,8 @@ Incorrect Network ID configuration can result in:
 3. Download and open the provided code on the Arduino IDE.
 4. Adjust any necessary parameters (e.g., NETWORK_ID, LORA_FREQUENCY).
 5. Upload the code to the esp32 devkit v1.
+6. Check the RTC time by typing `DATETIME` on the serial monitor
+7. If the date and time is off, adjust it using the `SETDATE <YYYY-MM-DD>` and `SETTIME <HH:MM:SS>` commands
 
 ### Troubleshooting
 
