@@ -71,7 +71,7 @@ The LoRa message is formatted as follows:
 ##NETWORK_ID@ENVSENSOR@NODE_ID:SEQUENCE:TIMESTAMP@TEMP;HUMIDITY;LIGHT;SOIL@BATTERY@CHECKSUM$$
 ```
 
-- ##: Start delimiter
+- `##`: Start delimiter
 - `NETWORK_ID`: Identifier for the network (e.g., "WD")
 - `ENVSENSOR`: Message type identifier
 - `NODE_ID`: Unique identifier for this sensor node
@@ -83,7 +83,7 @@ The LoRa message is formatted as follows:
 - `SOIL`: Soil moisture reading (V)
 - `BATTERY`: Battery voltage (V)
 - `CHECKSUM`: Hexadecimal checksum of the message
-- $$: End delimiter
+- `$$`: End delimiter
 
 Example:
 ```
