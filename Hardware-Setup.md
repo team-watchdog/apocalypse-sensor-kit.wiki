@@ -67,6 +67,9 @@ The **Arduino Pro Mini 3.3V 8MHz** development board is an ideal choice for this
 
 - Screw terminals are used for secure connections between the wires from the sensors and the circuit board.
 
+- Measure the total current draw from the battery to ensure proper power efficiency.
+A properly built sensor module should only draw around 10uA of current when it is asleep.
+
 ![Sensor circuit](https://github.com/user-attachments/assets/019a6df6-ac01-48df-aa03-bbd95e0f9457)
 
 ## Sensor Module Enclosure
