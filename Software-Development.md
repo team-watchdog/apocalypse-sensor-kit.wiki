@@ -238,6 +238,11 @@ The receiver device software is responsible for initializing the hardware compon
    - The function computes a checksum by summing the ASCII values of all characters in the message.
    - This ensures the integrity of the received message.
 
+### Cyclic Recording
+To ensure that the flash chip doesn't run out of space, a cyclic recording feature is used.
+
+This feature will automatically check the storage usage and automatically delete the oldest files if the usage goes above 75%
+
 ### Important: Network ID Configuration
 
 Ensure the Network ID on the receiver device matches the Network ID on the sensor module.
