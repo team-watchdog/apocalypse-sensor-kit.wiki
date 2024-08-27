@@ -18,6 +18,7 @@ Dig a narrow hole approximately 1 foot deep.
 **Install the Solar Panel**:
 - Route the solar panel wires into the PVC pipe through the same or a separate hole.
 - Tie a knot in the wires inside the pipe to secure the panel.
+- It is important to make sure that the solar panel is not shaded. Even a partial shading of the solar panel can reduce its power generation by around 80%
 
 **Attach the Enclosure**:
 - Fit the body part of the enclosure onto the standpipe by inserting the pipe into the 2-inch side of the reduction socket.
