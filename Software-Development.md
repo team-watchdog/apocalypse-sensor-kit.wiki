@@ -150,6 +150,29 @@ The device uses low-power sleep modes to conserve energy. It sleeps for approxim
 - Ensure all connections are secure and the power supply is adequate.
 - Verify that the LoRa frequency matches your regional regulations.
 
+### **Steps to Upload Firmware:**
+
+1. **Connect the TTL Converter to the Arduino Pro Mini:**
+   - **GND** on the TTL converter to **GND** on the Pro Mini.
+   - **VCC** on the TTL converter to **VCC** (3.3V) on the Pro Mini.
+   - **TX** on the TTL converter to **RX** on the Pro Mini.
+   - **RX** on the TTL converter to **TX** on the Pro Mini.
+   - **DTR** (if available) on the TTL converter to the **DTR** pin on the Pro Mini for auto-reset during upload.
+
+2. **Set Up the Arduino IDE:**
+   - Open the Arduino IDE.
+   - Go to **Tools > Board** and select **Arduino Pro or Pro Mini**.
+   - Go to **Tools > Processor** and select **ATmega328P (3.3V, 8 MHz)**.
+   - Go to **Tools > Port** and select the COM port corresponding to your TTL converter.
+
+3. **Upload the Sketch:**
+   - Open the sensor module firmware Arduino sketch.
+   - Click on the **Upload** button in the IDE.
+   - The firmware will be uploaded to the Arduino Pro Mini. If the DTR is connected, the upload should start automatically.
+
+4. **Troubleshooting:**
+   - If the upload fails, check the connections and ensure the correct COM port and board settings are selected.
+
 ## Receiver Device Software
 
 ### Software dependencies
@@ -253,6 +276,30 @@ Incorrect Network ID configuration can result in:
 2. Inability to properly filter and process your sensor data.
 
 ![Network id config](https://github.com/user-attachments/assets/ea9fbce8-4fb4-44a9-9130-286791859b2c)
+
+### **Steps to Upload Firmware:**
+
+1. **Connect the ESP32 Devkit V1 to Your Computer:**
+   - Use a micro USB cable to connect the ESP32 Devkit V1 to your computer. Ensure the cable is a data cable, not just a charging cable.
+
+2. **Select the Board and Port:**
+   - Go to **Tools > Board** and select **ESP32 Dev Module**.
+   - Go to **Tools > Port** and select the COM port corresponding to your ESP32.
+
+3. **Upload Your Sketch:**
+   - Open the Receiver Device Arduino sketch on the Arduino IDE.
+   - Click the **Upload** button (right arrow icon).
+   - The IDE will compile the sketch, and you should see "Connecting..." in the output window.
+
+4. **Press the BOOT Button (if needed):**
+   - If the upload process does not start automatically, press and hold the **BOOT** button on the ESP32 until you see the upload progress bar start moving, then release the button.
+
+5. **Verify the Upload:**
+   - Once the upload is complete, you should see the message **"Done uploading."** in the IDE.
+
+6. **Troubleshooting:**
+   - If the upload fails, double-check your COM port, ensure the correct board is selected, and try holding the **BOOT** button during the upload process.
+   - Make sure the ESP32 drivers are correctly installed on your computer. 
 
 ### Setup and Installation
 
