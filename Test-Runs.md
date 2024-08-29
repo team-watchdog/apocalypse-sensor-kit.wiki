@@ -28,8 +28,11 @@ The following environmental factors were measured:
 
 - Range: 0°C to 40°C
 - Daily Temperature Fluctuations: The temperature shows a clear pattern of daily fluctuations, with peaks and troughs occurring regularly. The peaks suggest daytime highs, while the troughs represent nighttime lows.
+
 - Consistent Pattern: The graph indicates a consistent pattern throughout the period, with no significant outliers or abrupt changes in temperature. This suggests stable environmental conditions over the monitored days.
+
 - Slight Temperature Dip Around 8/20/2024: There is a noticeable dip in the overall temperature trend around the middle of the graph, particularly around August 20, 2024. The area have been experiencing cloudy weather for few days in a row which could be the cause of a brief period of cooler weather during this time.
+
 - Gradual Increase in Daily Peaks: Towards the end of the graph, the daily peak temperatures appear to be gradually increasing, indicating a slight warming trend as the cloudy / rainy weather conditions came to an end.
 
 ### Humidity
@@ -38,9 +41,13 @@ The following environmental factors were measured:
 
 - Range: 0% to 100%
 - High Humidity Levels: The humidity remains consistently high throughout the period, typically ranging between 75% and 100%. This indicates a generally moist environment, which might be typical for the location being monitored.
+
 - Minor Daily Fluctuations: There are minor fluctuations in humidity levels each day, but the changes are relatively small compared to the overall high values, suggesting a stable and consistently humid environment.
+
 - Sudden Drop on 8/18/2024: There is a noticeable and abrupt drop in humidity around August 18, 2024, where it dips close to 0%. This is likely an outlier or error in the data collection rather than a true environmental change.
+
 - Occasional Dips in Humidity: Other brief and smaller dips in humidity are observed sporadically, which might represent brief changes in environmental conditions or potential sensor anomalies.
+
 - Slight Decrease Towards the End: Towards the latter part of the graph, there is a slight downward trend in the humidity peaks, indicating a minor decrease in overall humidity levels, but they still remain relatively high.
 
 ### Soil Moisture
@@ -48,7 +55,13 @@ The following environmental factors were measured:
 ![Soil moisture](https://github.com/user-attachments/assets/7199cb91-722d-44ab-a6a0-9153dd38f7e6)
 
 - Range: 0% to 100%
-- Observations: 
+- Gradual Increase: Moisture percentage gradually rises from the beginning, indicating the starting of the rainy weather.
+
+- Peak Moisture: Peak moisture is show around August 18, 2024 where the area have being receiving rain for few days.
+
+- Gradual Decrease: Gradual decrease in moistures indicates the ending of the rainy days and the ground slowly drying up.
+
+- Occasional spice: Small occasions spikes may suggest the reading are noisy.
 
 ### Light Intensity
 
