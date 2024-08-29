@@ -1,0 +1,81 @@
+# Location 1 - Mt Lavinia, Sri Lanka
+
+## Overview
+This repository contains data and analysis from a 18-day test run of an Apocalypse sensor kit in Mt Lavinia, Sri Lanka. This test aims to monitor the performance of the sensor kit in a real life setting. This will enable us to spot and fix or improve any issues or anomalies the setup might have.
+
+## Test Setup
+- **Duration**: 18 days
+- **Location**: Mt Lavinia, Sri Lanka
+- **Number of Sensor Setups**: 1 (out of 3 total locations)
+- **Date Range**: August 09, 2024 - August 27, 2024
+
+## Sensor Placement
+![image](https://github.com/user-attachments/assets/087a6354-946d-4d65-bcfb-9ad0bb92ad35)
+
+## Sensors and Measurements
+The following environmental factors were measured:
+1. Temperature (°C)
+2. Humidity (%)
+3. Soil Moisture (V)
+4. Light Intensity (Lux)
+5. Battery Voltage (%)
+
+## Data Visualisation
+
+### Temperature
+
+![Temperature](https://github.com/user-attachments/assets/00d8411c-84fb-44b8-a065-3acd75e487e1)
+
+- Range: 0°C to 40°C
+- Daily Temperature Fluctuations: The temperature shows a clear pattern of daily fluctuations, with peaks and troughs occurring regularly. The peaks suggest daytime highs, while the troughs represent nighttime lows.
+- Consistent Pattern: The graph indicates a consistent pattern throughout the period, with no significant outliers or abrupt changes in temperature. This suggests stable environmental conditions over the monitored days.
+- Slight Temperature Dip Around 8/20/2024: There is a noticeable dip in the overall temperature trend around the middle of the graph, particularly around August 20, 2024. The area have been experiencing cloudy weather for few days in a row which could be the cause of a brief period of cooler weather during this time.
+- Gradual Increase in Daily Peaks: Towards the end of the graph, the daily peak temperatures appear to be gradually increasing, indicating a slight warming trend as the cloudy / rainy weather conditions came to an end.
+
+### Humidity
+
+![Humidity](https://github.com/user-attachments/assets/b058ba19-3a25-49a8-a7de-3a531d18d1f5)
+
+- Range: 0% to 100%
+- High Humidity Levels: The humidity remains consistently high throughout the period, typically ranging between 75% and 100%. This indicates a generally moist environment, which might be typical for the location being monitored.
+- Minor Daily Fluctuations: There are minor fluctuations in humidity levels each day, but the changes are relatively small compared to the overall high values, suggesting a stable and consistently humid environment.
+- Sudden Drop on 8/18/2024: There is a noticeable and abrupt drop in humidity around August 18, 2024, where it dips close to 0%. This is likely an outlier or error in the data collection rather than a true environmental change.
+- Occasional Dips in Humidity: Other brief and smaller dips in humidity are observed sporadically, which might represent brief changes in environmental conditions or potential sensor anomalies.
+- Slight Decrease Towards the End: Towards the latter part of the graph, there is a slight downward trend in the humidity peaks, indicating a minor decrease in overall humidity levels, but they still remain relatively high.
+
+### Soil Moisture
+
+![Soil moisture](https://github.com/user-attachments/assets/7199cb91-722d-44ab-a6a0-9153dd38f7e6)
+
+- Range: 0% to 100%
+- Observations: 
+
+### Light Intensity
+
+![Light intensity](https://github.com/user-attachments/assets/e8dde847-f539-48b2-a280-50515a841221)
+
+- Range: 0 to 60,000 Lux
+-   Distinct Daily Peaks: The graph shows distinct daily peaks in light intensity, with each peak representing periods of high light exposure, during daytime hours. The peaks are sharp, indicating a rapid increase and decrease in light intensity.
+    
+-   Maximum Intensity Variations: The peak values vary significantly, ranging up to 60,000 Lux. The intensity of these peaks fluctuates, suggesting variable light exposure across different days, possibly due to weather conditions or other environmental factors.
+
+-   Low Baseline During Night: Between peaks, the light intensity drops close to zero, indicating nighttime periods with little to no light exposure.
+    
+-   Period of Reduced Peaks Around 8/18/2024: There is a noticeable reduction in peak intensity and frequency around August 18, 2024. The area have been experiencing cloudy weather for few days in a row which could be the cause of a brief period of cooler weather during this time.
+    
+-   Increasing Light Levels Towards the End: Towards the latter part of the graph, the peaks appear to increase in both frequency and intensity, suggesting longer or more intense daylight exposure during these days.
+
+## Key Findings
+The environment exhibits stable daily cycles of temperature, humidity, and light, with minor anomalies and a slight warming trend. This pattern reflects typical daily environmental dynamics, possibly influenced by local weather conditions and seasonal changes.
+
+## Issues and Challenges
+1. This particular sensor module did not have the necessary circuitry to perform battery level monitoring. Hence we were unable to extract accurate battery voltage fluctuation data with this module.
+
+2. Humidity regularly reaching 100% may indicate poor airflow through the PVC stand pipe were the DHT11 sensor is placed in. This may cause more humidity to be trapped inside the stand pipe influencing the overall humidity value.
+
+## Suggested Fixes
+1. Increase the number of holes in the PVC stand pipe.
+2. Introduce the battery monitor circuitry to this module as well.
+
+## Data Access
+Raw data and detailed logs are available in the `data` directory of this repository.
