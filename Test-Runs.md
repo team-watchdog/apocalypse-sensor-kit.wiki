@@ -165,7 +165,9 @@ The following environmental factors were measured:
 
 - Range: 0 to 60,000 Lux
 
-- observations
+- Periods of No Data: Following the initial fluctuations, there is a periods where light intensity is near zero (until around August 18, 2024). This indicates the sensor module was offline or in a low-light environment (e.g., night-time or cloudy weather).
+
+- Brief Peaks and Rapid Decays: Around mid-August (around August 18, 2024), the graph shows brief peaks in light intensity followed by rapid drops back to near-zero levels. These sudden peaks may correspond to the sensor briefly coming online or capturing moments of bright light, such as direct sunlight breaking through clouds, followed by rapid cessation of light exposure.
 
 ## Key Findings
 
