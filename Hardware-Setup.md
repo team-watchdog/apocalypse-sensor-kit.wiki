@@ -14,22 +14,24 @@ The sensor module is designed with the following key features:
 
 ### Components Required
 
-- Arduino Pro Mini 3.3V 8MHz board x 1
-- DHT11 temperature and humidity sensor x 1
-- BH1750FVI light intensity sensor x 1
-- 2N7000 MOSFET x 1
-- 1M ohm resistors x 2
-- LiPo battery (<1000mAh) x 1
-- CN3065 solar charger module x 1
-- 6V 1W mini solar panel x 1
-- MCP1700T-3302E/TT voltage regulator x 1
-- 1uF ceramic capacitors x 2
-- LoRa Ra-02 module x 1
-- Perforated board (dot board) x 1
-- Wires in 4 colors
-- Female pin header bars x 2
-- TTL
-- USB Mini cable
+- Arduino Pro Mini 3.3V 8MHz board x 1 **(Rs.950)**
+- DHT11 temperature and humidity sensor x 1 **(Rs.230)**
+- BH1750FVI light intensity sensor x 1 **(Rs.450)**
+- 2N7000 MOSFET x 1 **(Rs.20)**
+- 1M ohm resistors x 2 **(Rs.10)**
+- LiPo battery (<1000mAh) x 1 **(Rs.1500)**
+- CN3065 solar charger module x 1 **(Rs.400)**
+- 6V 1W mini solar panel x 1 **(Rs.400)**
+- MCP1700T-3302E/TT voltage regulator x 1 **(Rs.230)**
+- 1uF ceramic capacitors x 2 **(Rs.4)**
+- LoRa Ra-02 module x 1 **(Rs.1450)**
+- Perforated board (dot board) x 1 (Rs.200)
+- Wires in 4 colors **(Rs.200)**
+- Female pin header bars x 2 **(Rs.50)**
+- TTL converter **(Rs.420)**
+- USB Mini cable **(Rs.100)**
+
+**Costs as of 2024 in Sri Lanka**
 
 ### Design Considerations
 
@@ -159,15 +161,15 @@ The receiver device is designed with the following key features:
 
 ### Components Required
 
-- ESP32 Dev Kit V1 with an SPI flash of more than 4MB x 1
-- LoRa Ra-02 module x 1
-- DS1307 RTC module x 1
-Continuing the document:
+- ESP32 Dev Kit V1 with an SPI flash of more than 4MB x 1 **(Rs.1400)**
+- LoRa Ra-02 module x 1 **(Rs.1450)**
+- DS1307 RTC module x 1 **(Rs.230)**
+- Perforated board (dot board) x 1 **(Rs.200)**
+- Female pin header bars x 2 **(Rs.50)**
+- Wires in 4 colors **(Rs.100)**
+- Power adapter with MicroUSB cable x 1 **(Rs.1000)**
 
-- Perforated board (dot board) x 1
-- Female pin header bars x 2
-- Wires in 4 colors
-- Power adapter with MicroUSB cable x 1
+**Costs as of 2024 in Sri Lanka**
 
 ### Design Considerations
 
