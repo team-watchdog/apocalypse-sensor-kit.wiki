@@ -25,7 +25,7 @@ The sensor module is designed with the following key features:
 - MCP1700T-3302E/TT voltage regulator x 1 **(Rs.230)**
 - 1uF ceramic capacitors x 2 **(Rs.4)**
 - LoRa Ra-02 module x 1 **(Rs.1450)**
-- Perforated board (dot board) x 1 (Rs.200)
+- Perforated board (dot board) x 1 **(Rs.200)**
 - Wires in 4 colors **(Rs.200)**
 - Female pin header bars x 2 **(Rs.50)**
 - TTL converter **(Rs.420)**
@@ -85,12 +85,14 @@ The sensor module must be housed in an enclosure designed to withstand environme
 
 Hence the enclosure was built using the below material which are easily findable in any local hardware.
 
-- 3.5" diameter 1 ft long PVC downpipe
-- 3.5" PVC end cap for the downpipe
-- 3.5" to 2" reducing socket
-- 2" diameter 2 ft long PVC pipe
-- 11" x 3.5" rectangular piece of plywood
-- Zip ties
+- 3.5" diameter 1 ft long PVC downpipe **(Rs.220)**
+- 3.5" PVC end cap for the downpipe **(Rs.150)**
+- 3.5" to 2" reducing socket **(Rs.250)**
+- 2" diameter 2 ft long PVC pipe **(Rs.100)**
+- 11" x 3.5" rectangular piece of plywood **(Rs.50)**
+- Zip ties **(Rs.20)**
+
+**Costs as of 2024 in Sri Lanka**
 
 ### Preparing the Cap
 
