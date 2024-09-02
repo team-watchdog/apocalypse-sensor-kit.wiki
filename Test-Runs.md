@@ -167,16 +167,48 @@ The following environmental factors were measured:
 
 - Periods of No Data: Following the initial fluctuations, there is a periods where light intensity is near zero (until around August 18, 2024). This indicates the sensor module was offline or in a low-light environment (e.g., night-time or cloudy weather).
 
-- Brief Peaks and Rapid Decays: Around mid-August (around August 18, 2024), the graph shows brief peaks in light intensity followed by rapid drops back to near-zero levels. These sudden peaks may correspond to the sensor briefly coming online or capturing moments of bright light, such as direct sunlight breaking through clouds, followed by rapid cessation of light exposure.
+- Brief Peaks and Rapid Decays: Around mid-August (around August 18, 2024), the graph shows brief peaks in light intensity followed by rapid drops back to near-zero levels. These sudden peaks may capturing moments of bright light, such as direct sunlight breaking through clouds, followed by rapid end of light exposure.
+
+- Gradual Increase and Spikes Towards the End: Towards the end of the data collection period (near August 25, 2024), the graph shows a more gradual increase in light intensity, followed by multiple sharp spikes that reach higher values. This suggests that the sensor was active and capturing more consistent light exposure patterns, possibly indicating longer daylight hours, periods of sunlight, or varying light conditions.
+
+- Sensor Offline or Shaded Periods: Several flatline segments at or near zero lux indicate potential periods when the sensor was offline, malfunctioning, or in a shaded conditions (e.g., during nighttime or shaded areas).
+
+## Battery
+
+![Battery](https://github.com/user-attachments/assets/664a2e94-a27f-4a10-99c1-798aefa247ee)
+
+- Initial Voltage Levels: The battery starts at around 4V, which is consistent with a fully charged single-cell LiPo battery.
+There are small fluctuations in the voltage readings at the start, which are normal for battery-powered devices due to changes in load or temperature.
+
+- Gradual Decline Over Time: A slight, consistent decrease in voltage can be observed from August 11 to around August 18, indicating typical battery discharge over time.
+The decrease is relatively steady, suggesting a consistent power draw from the module and no significant spikes in power consumption.
+
+- Dipping below operating voltage: After August 18, it can be a gradual decline down to 3.50V which is the lowest voltage the sensor module can operate. This indicates insufficient recharging of the batteries. This could be caused by poor light conditions such as cloudy weather or shading.
+
+- Increase in Voltage: Around August 25, there is a noticeable increase in voltage, returning close to 4V.
+This suggests that the solar charging is happening at a higher efficiency.
+
+- Consistent Post-Increase Behavior: After the voltage increase, the battery maintains a relatively stable level, slightly fluctuating around 3.8V to 4V.
 
 ## Key Findings
 
+Location 2 demonstrates a high humidity environment with generally stable temperatures but variable light conditions.
+There are periods of missing data across all sensors due to known offline status, indicating challenges in sensor reliability or environmental interference.
 
 ## Issues and Challenges
+1. Two major sensor downtimes were recorded.
+2. Upon diagnosis, it was revealed that the first major downtime (from 12th to 16th) was caused by a loose LoRa module which prevented the sensor module from sending data. It was fixed by manual intervention.
+3. The second downtime was caused by a battery drain. This could have happed due to a combination of few reasons.
+   * Higher power consumption of the module due to a build defect.
+   * The area experiencing a few cloudy days in a raw (from 16th to 21st) where the solar panels did not generate much power.
+   * Nearby trees regularly casting shadows on the solar panel.
 
+   After the light conditions improved, the sensor node came back online without other any manual intervention. 
 
 ## Suggested Fixes
-
+1. Problems with loose components can be avoided by careful handling.
+2. It is recommended to redo the wiring of the sensor module circuit if its consuming higher current (more than 30uA) when its in sleep mode.
+3. Make sure to remove any tree branches or other things that might cast shadows on the solar panel.
 
 ## Data Access
 Raw data and detailed logs are available in the `data` directory of this repository.
