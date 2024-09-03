@@ -208,7 +208,99 @@ There are periods of missing data across all sensors due to known offline status
 ## Suggested Fixes
 1. Problems with loose components can be avoided by careful handling.
 2. It is recommended to redo the wiring of the sensor module circuit if its consuming higher current (more than 30uA) when its in sleep mode.
-3. Make sure to remove any tree branches or other things that might cast shadows on the solar panel.
+3. Make sure to remove any tree branches or other objects that might cast shadows over the solar panel.
+
+## Data Access
+Raw data and detailed logs are available in the `data` directory of this repository.
+
+# Location 3 - Pannipitiya, Sri Lanka
+
+## Overview
+This repository contains data and analysis from a 18-day test run of an Apocalypse sensor kit in Pannipitiya, Sri Lanka. This test aims to monitor the performance of the sensor kit in a real life setting. This will enable us to spot and fix or improve any issues or anomalies the setup might have.
+
+## Test Setup
+- **Duration**: 18 days
+- **Location**: Pannipitiya, Sri Lanka
+- **Number of Sensor Setups**: 3 (out of 3 total locations)
+- **Date Range**: August 10, 2024 - August 28, 2024
+
+## Sensor Placement
+
+![image](https://github.com/user-attachments/assets/001c0fb6-7cff-4ae1-9d9d-658abda59d26)
+
+## Sensors and Measurements
+The following environmental factors were measured:
+1. Temperature (°C)
+2. Humidity (%)
+3. Soil Moisture (V)
+4. Light Intensity (Lux)
+5. Battery Voltage (%)
+
+## Data Visualisation
+
+### Temperature
+
+![Temperature pannipitiya](https://github.com/user-attachments/assets/43ddc414-e5bd-460f-9292-842e83a977b3)
+
+- Range: 0°C to 50°C
+
+- Initial Temperature Variation: The graph starts around 25°C to 30°C and shows a period of fluctuations, peaking close to 35°C to 40°C multiple times. These fluctuations could be due to changing environmental conditions, such as day-night cycles or variable weather.
+
+- Sudden Temperature Drop: A significant drop to nearly 0°C is observed around August 14-15, 2024.
+This drop is likely an anomaly, possibly due to a sensor error, malfunction, or a brief power loss.
+
+- Gradual Increase After Anomaly: Following the anomaly, the temperature readings stabilize around 25°C to 30°C.
+
+- Flat Lines After Anomaly: It shows a period of not data from 15th to 19th and again from 20th to 28th. This could be due to sensor module going offline.
+
+### Humidity
+
+![Humidity pannipitiya](https://github.com/user-attachments/assets/a26dc780-c507-4c25-be55-cefb49d61a7c)
+
+- Range: 0% to 100%
+
+- Initial High Humidity: The humidity starts at around 50-60% and quickly rises to over 90%.
+The early part of the graph shows some fluctuations, but humidity mostly stays high, close to 100% for several days until August 18, 2024.
+
+- Sudden Spikes and Drops: Around August 19-20, 2024, there are sharp spikes and drops in humidity levels, indicating sudden changes. Humidity briefly spikes close to 100% and then drops sharply below 50%.
+These abrupt changes may be due to sensor noise, a temporary malfunction, or rapid environmental changes.
+
+- Flat Lines After Anomaly: It shows a period of not data from 15th to 19th and again from 20th to 28th. This could be due to sensor module going offline.
+
+### Soil Moisture
+
+![Soil moisture pannipitiya](https://github.com/user-attachments/assets/64e445c6-2182-4c44-acc7-307a6ec96996)
+
+- Range: 0% to 100%
+
+- Unpredictable pattern: The soil moisture sensor reading show almost random variations that does not seam to follow a patter, this could indicate of a faulting soil moisture sensor.
+
+### Light Intensity
+
+![Light Intensity pannipitiya](https://github.com/user-attachments/assets/4b8fe686-5fc5-4f11-b0c4-11c5f295ee1e)
+
+- Range: 0 to 60,000 Lux
+
+- Observations
+
+## Battery
+
+![Battery pannipitiya](https://github.com/user-attachments/assets/0e69b060-00ec-4633-a592-6c82ecc44bd6)
+
+- Observation
+
+## Key Findings
+
+
+
+## Issues and Challenges
+1. 
+2. 
+
+## Suggested Fixes
+1. 
+2. 
+3. 
 
 ## Data Access
 Raw data and detailed logs are available in the `data` directory of this repository.
