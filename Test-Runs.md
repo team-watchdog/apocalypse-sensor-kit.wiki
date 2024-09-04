@@ -7,7 +7,7 @@ This repository contains data and analysis from a 18-day test run of an Apocalyp
 - **Duration**: 18 days
 - **Location**: Mt Lavinia, Sri Lanka
 - **Number of Sensor Setups**: 1 (out of 3 total locations)
-- **Date Range**: August 09, 2024 - August 27, 2024
+- **Date Range**: August 10, 2024 - August 28, 2024
 
 ## Sensor Placement
 ![image](https://github.com/user-attachments/assets/087a6354-946d-4d65-bcfb-9ad0bb92ad35)
@@ -23,7 +23,7 @@ The following environmental factors were measured:
 
 ### Temperature
 
-![Temperature](https://github.com/user-attachments/assets/00d8411c-84fb-44b8-a065-3acd75e487e1)
+![Temperature Mt Lavinia](https://github.com/user-attachments/assets/5ead63da-be29-4554-8e8e-9aaf57f612f5)
 
 - Range: 0°C to 40°C
 - Daily Temperature Fluctuations: The temperature shows a clear pattern of daily fluctuations, with peaks and troughs occurring regularly. The peaks suggest daytime highs, while the troughs represent nighttime lows.
@@ -36,7 +36,7 @@ The following environmental factors were measured:
 
 ### Humidity
 
-![Humidity](https://github.com/user-attachments/assets/b058ba19-3a25-49a8-a7de-3a531d18d1f5)
+![Humidity Mt Lavinia](https://github.com/user-attachments/assets/f2a5d68b-3eec-4a2c-aa07-d97775269c07)
 
 - Range: 0% to 100%
 - High Humidity Levels: The humidity remains consistently high throughout the period, typically ranging between 75% and 100%. This indicates a generally moist environment, which might be typical for the location being monitored.
@@ -51,7 +51,7 @@ The following environmental factors were measured:
 
 ### Soil Moisture
 
-![Soil moisture](https://github.com/user-attachments/assets/7199cb91-722d-44ab-a6a0-9153dd38f7e6)
+![Soil moisture Mt Lavinia](https://github.com/user-attachments/assets/1807f4d8-262f-4a7b-b3e4-b2a5815391d9)
 
 - Range: 0% to 100%
 - Gradual Increase: Moisture percentage gradually rises from the beginning, indicating the starting of the rainy weather.
@@ -64,7 +64,7 @@ The following environmental factors were measured:
 
 ### Light Intensity
 
-![Light intensity](https://github.com/user-attachments/assets/e8dde847-f539-48b2-a280-50515a841221)
+![Light intensity Mt Lavinia](https://github.com/user-attachments/assets/536316b6-e781-48de-836d-ccd9e6b3bb6f)
 
 - Range: 0 to 60,000 Lux
 -   Distinct Daily Peaks: The graph shows distinct daily peaks in light intensity, with each peak representing periods of high light exposure, during daytime hours. The peaks are sharp, indicating a rapid increase and decrease in light intensity.
