@@ -13,7 +13,7 @@
 * [Installation and Deployment](Installation-and-Deployment)
 * [Maintenance and Troubleshooting](Maintenance-and-Troubleshooting)
 
-#Tests
+# Tests
 * [Test Runs](https://github.com/team-watchdog/apocalypse-sensor-kit/wiki/Test-Runs)
 
 ## Project Info
