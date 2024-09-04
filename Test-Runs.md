@@ -273,7 +273,7 @@ These abrupt changes may be due to sensor noise, a temporary malfunction, or rap
 
 - Range: 0% to 100%
 
-- Unpredictable pattern: The soil moisture sensor reading show almost random variations that does not seam to follow a patter, this could indicate of a faulting soil moisture sensor.
+- Unpredictable pattern: The soil moisture sensor reading show almost random variations that does not seem to follow a patter, this could indicate of a faulting soil moisture sensor.
 
 ### Light Intensity
 
@@ -281,26 +281,34 @@ These abrupt changes may be due to sensor noise, a temporary malfunction, or rap
 
 - Range: 0 to 60,000 Lux
 
-- Observations
+- Initial Light Intensity Fluctuations: The light intensity shows significant fluctuation in the range from 0 to 20,000 lux in the first few days, This indicates that the sensor was not receiving any direct sunlight at any time of the day.
+
+- Sharp Peak Followed by Low Intensity: A sharp peak around August 11, 2024, reaching nearly 15,000 lux, may indicate a sudden exposure to bright light, such as direct sunlight or an artificial light source.
+
+- Near Zero Flat Lines: Near zero flat lines suggests that no readings were taken during this period indicating a sensor downtime.
 
 ## Battery
 
 ![Battery pannipitiya](https://github.com/user-attachments/assets/0e69b060-00ec-4633-a592-6c82ecc44bd6)
 
-- Observation
+- Gradual decrease with Minor Fluctuations: From August 10 to August 15, 2024, the battery voltage decreases gradually overtime, fluctuating slightly around 3.7V to 4.0V. This indicates an unusual rate of battery depletion with not enough charging.
+
+- Sudden Drop to Zero: On August 13, 2024, there is a sudden drop in voltage to 0V, which then quickly returns to the previous stable voltage level. This drop suggests a potential temporary disconnection or power failure.
+
+- Down time: The graph shows the battery voltage dipping down to around 3.4V by 18th, and the sensor has gone offline due to insufficient power. The graph shows a the battery again draining from 4.1V to 3.3V in a single day. This may indicate a faulty battery.
 
 ## Key Findings
 
-
+Location 3 is an environment with low light intensity conditions and with higher temperatures. There are periods of missing data across all the readings due to sensor downtimes caused by the faulty battery. 
 
 ## Issues and Challenges
-1. 
-2. 
+1. It is evident in the light intensity graph that the sensor module was sitting in a place where it does not receive direct sunlight for its solar panels to generate much power. But a properly built sensor module should be able to operate for a long time (more than 2 months) in these conditions.
+2. The soil moisture sensor seems to be giving inaccurate readings. It is likely a faulty component.
+3. This particular device seems to have a bad battery which cannot hold its charge for long.
 
 ## Suggested Fixes
-1. 
-2. 
-3. 
+1. Replacing the battery and the charging circuit is a proper fix for the power issue.
+2. Replacing the soil moistures sensor with a tested new sensor.
 
 ## Data Access
 Raw data and detailed logs are available in the `data` directory of this repository.
