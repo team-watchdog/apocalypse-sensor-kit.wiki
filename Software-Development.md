@@ -98,6 +98,24 @@ To parse this message:
 4. The fifth part contains the battery voltage
 5. Everything between `##` and `$$` should be used to verify the checksum
 
+## Soil moisture sensor calibration
+
+**Identify Calibration Points:**
+
+- `dryValue`: This represents the analog value output by the sensor when the soil is completely dry. The default dry value is set to 690.
+- `wetValue`: This represents the analog value output when the soil is completely saturated with water. The default wet value is set to 380.
+
+**Collect Calibration Data:**
+
+- Place the soil moisture sensor in a sample of completely dry soil (or leave it exposed to air) and record the analog value. This is the dry value.
+- Submerge the sensor in a sample of water-saturated soil and record the analog value. This is the wet value.
+
+**Adjusting Calibration Values:**
+
+The default calibration values (`dryValue = 690` and `wetValue = 380`) may need to be adjusted depending on,
+- Sensor Variability: Different sensors might have slight variations in their readings.
+- Environmental Conditions: Soil type, salinity, and temperature can affect the sensor's readings.
+
 ### IMPORTANT: Network ID Configuration
 
 The Network ID is a crucial parameter that MUST be customized for your specific implementation. It serves as a filter for the receiver device to process only messages from sensors within its group.
