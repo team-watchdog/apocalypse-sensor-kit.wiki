@@ -16,7 +16,7 @@ This repository contains data and analysis from a 18-day test run of an Apocalyp
 The following environmental factors were measured:
 1. Temperature (°C)
 2. Humidity (%)
-3. Soil Moisture (V)
+3. Soil Moisture (%)
 4. Light Intensity (Lux)
 
 ## Data Visualisation
@@ -110,9 +110,9 @@ This repository contains data and analysis from a 18-day test run of an Apocalyp
 The following environmental factors were measured:
 1. Temperature (°C)
 2. Humidity (%)
-3. Soil Moisture (V)
+3. Soil Moisture (%)
 4. Light Intensity (Lux)
-5. Battery Voltage (%)
+5. Battery Voltage (V)
 
 ## Data Visualisation
 
@@ -148,8 +148,16 @@ The following environmental factors were measured:
 
 ### Soil Moisture
 
-![Soil moisture](https://github.com/user-attachments/assets/b335adc0-284e-4506-8927-dfcd990cb7c1)
+![Soil moisture Piliyandala](https://github.com/user-attachments/assets/5d88cf53-4e60-46ac-b3b0-bf7765f2675b)
 
+- **Note:** The microcontroller reads input from the soil moisture sensor as an analog voltage input. Afterwards this input is converter into a percentage using below formula.
+    `100 - ((Vr - Wv)/(Dv-Wv)*100` where,
+    - Vr - analog voltage reading
+    - 
+    - 
+    - 
+    - 
+    - 
 - Range: 0% to 100%
 - Gradual Increase: Moisture percentage gradually rises from the beginning, indicating the starting of the rainy weather.
 
@@ -232,9 +240,9 @@ This repository contains data and analysis from a 18-day test run of an Apocalyp
 The following environmental factors were measured:
 1. Temperature (°C)
 2. Humidity (%)
-3. Soil Moisture (V)
+3. Soil Moisture (%)
 4. Light Intensity (Lux)
-5. Battery Voltage (%)
+5. Battery Voltage (V)
 
 ## Data Visualisation
 
