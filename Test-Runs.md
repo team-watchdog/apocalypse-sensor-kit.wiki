@@ -53,7 +53,16 @@ The following environmental factors were measured:
 
 ![Soil moisture Mt Lavinia](https://github.com/user-attachments/assets/1807f4d8-262f-4a7b-b3e4-b2a5815391d9)
 
+- **Note:** The microcontroller reads input from the soil moisture sensor as an analog voltage input. Afterwards this input is converter into a percentage using below formula.
+    
+`100 - ((Vr - Wv)/(Dv-Wv)*100` where,
+
+    Vr - analog voltage reading
+    Wv - wet voltage reading
+    Dv - dry voltage reading
+
 - Range: 0% to 100%
+
 - Gradual Increase: Moisture percentage gradually rises from the beginning, indicating the starting of the rainy weather.
 
 - Peak Moisture: Peak moisture is show around August 18, 2024 where the area have being receiving rain for few days.
@@ -151,19 +160,22 @@ The following environmental factors were measured:
 ![Soil moisture Piliyandala](https://github.com/user-attachments/assets/5d88cf53-4e60-46ac-b3b0-bf7765f2675b)
 
 - **Note:** The microcontroller reads input from the soil moisture sensor as an analog voltage input. Afterwards this input is converter into a percentage using below formula.
-    `100 - ((Vr - Wv)/(Dv-Wv)*100` where,
-    - Vr - analog voltage reading
-    - 
-    - 
-    - 
-    - 
-    - 
+    
+`100 - ((Vr - Wv)/(Dv-Wv)*100` where,
+
+    Vr - analog voltage reading
+    Wv - wet voltage reading
+    Dv - dry voltage reading
+
 - Range: 0% to 100%
+
+- Near 100% flat line: Near 100% flat lines indicate the sensor reading zero voltage due to defect or bad connection.
+
 - Gradual Increase: Moisture percentage gradually rises from the beginning, indicating the starting of the rainy weather.
 
 - Peak Moisture: Peak moisture is show around August 18, 2024 where the area have being receiving rain for few days.
 
-- Gradual Decrease: Gradual decrease in moistures indicates the ending of the rainy days and the ground slowly drying up.
+- Gradual Decrease: Gradual decrease in moistures indicates the ground slowly drying up.
 
 - Occasional spice: Small occasions spikes may suggest the reading are noisy.
 
@@ -277,7 +289,15 @@ These abrupt changes may be due to sensor noise, a temporary malfunction, or rap
 
 ### Soil Moisture
 
-![Soil moisture pannipitiya](https://github.com/user-attachments/assets/64e445c6-2182-4c44-acc7-307a6ec96996)
+![Soil moisture pannipitiya](https://github.com/user-attachments/assets/c0fa9f42-40e3-47a4-9dcf-30262941b1ee)
+
+- **Note:** The microcontroller reads input from the soil moisture sensor as an analog voltage input. Afterwards this input is converter into a percentage using below formula.
+    
+`100 - ((Vr - Wv)/(Dv-Wv)*100` where,
+
+    Vr - analog voltage reading
+    Wv - wet voltage reading
+    Dv - dry voltage reading
 
 - Range: 0% to 100%
 
