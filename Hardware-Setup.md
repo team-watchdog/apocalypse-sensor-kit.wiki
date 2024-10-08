@@ -78,7 +78,7 @@ A properly built sensor module should only draw around 10uA of current when it i
 
 - For an easier build, The PCB version of the Apocalypse Sensor Module is available in our repo.
 
-- Refer the ![PCB_Instructions]() for instructions on how to get the PCB manufactured.
+- Refer the ![PCB_Instructions](https://github.com/team-watchdog/apocalypse-sensor-kit/blob/main/PCB_Files/PCB_Instructions.md) for instructions on how to get the PCB manufactured.
 
 ![PCB graphic](https://github.com/user-attachments/assets/f3591899-9996-4ea6-ab41-496eece643a3)
 
@@ -220,10 +220,12 @@ The **ESP32 Dev Kit V1** is a powerful and versatile development board based on 
 
 ### Using the PCB
 
-- Just like for the Sensor module circuit, there is a PCB version of the receiver circuit is also available on our repo
+- Just like for the Sensor module circuit, there is a PCB version of the receiver circuit is also available on our repo.
 
-- All module placements are marked on the PCB
+- All module placements are marked on the PCB.
 
-- You should only solder female pin headers to the relevant placements and plugin the relevant modules
+- You should only solder female pin headers to the relevant placements and plugin the relevant modules.
+
+- Refer the [PCB_Instructions](https://github.com/team-watchdog/apocalypse-sensor-kit/blob/main/PCB_Files/PCB_Instructions.md) for instructions on how to get the PCB manufactured.
 
 ![Receiver PCB](https://github.com/user-attachments/assets/f8c9eb71-7852-4edd-812f-5455ecbf2c5f)
