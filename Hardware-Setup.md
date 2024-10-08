@@ -78,7 +78,7 @@ A properly built sensor module should only draw around 10uA of current when it i
 
 - For an easier build, The PCB version of the Apocalypse Sensor Module is available in our repo.
 
-- Refer the ![PCB_Instructions](https://github.com/team-watchdog/apocalypse-sensor-kit/blob/main/PCB_Files/PCB_Instructions.md) for instructions on how to get the PCB manufactured.
+- Refer the [PCB_Instructions](https://github.com/team-watchdog/apocalypse-sensor-kit/blob/main/PCB_Files/PCB_Instructions.md) for instructions on how to get the PCB manufactured.
 
 ![PCB graphic](https://github.com/user-attachments/assets/f3591899-9996-4ea6-ab41-496eece643a3)
 
