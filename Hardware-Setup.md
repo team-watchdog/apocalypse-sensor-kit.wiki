@@ -74,6 +74,25 @@ A properly built sensor module should only draw around 10uA of current when it i
 
 ![Sensor circuit](https://github.com/user-attachments/assets/019a6df6-ac01-48df-aa03-bbd95e0f9457)
 
+### Using PCB
+
+- For an easier build, The PCB version of the Apocalypse Sensor Module is available in our repo.
+
+- Refer the ![PCB_Instructions]() for instructions on how to get the PCB manufactured.
+
+![PCB graphic](https://github.com/user-attachments/assets/f3591899-9996-4ea6-ab41-496eece643a3)
+
+- Placements and values of all components that should go on the PCB is marked.
+
+- Solder all components into the placements marked on the PCB
+
+- The CN3065 solar charging module is connected between the solar panel and the battery, with the battery directly powering the rest of the circuit.
+
+- Screw terminals are used for secure connections between the wires from the sensors and the circuit board.
+
+![PCB](https://github.com/user-attachments/assets/590df6ec-c9ed-442d-9054-8182a85b60f5)
+
+
 ## Sensor Module Enclosure
 
 The sensor module must be housed in an enclosure designed to withstand environmental conditions and ensure the protection of internal components. The enclosure should have the following properties:
@@ -198,3 +217,13 @@ The **ESP32 Dev Kit V1** is a powerful and versatile development board based on 
 ![Receiver Device Circuit](https://github.com/user-attachments/assets/abac376d-c902-4a1b-b522-073a57d856ec)
 
 ![Receiver Device Actual Picture](https://github.com/user-attachments/assets/27736ea6-e325-473c-9868-65d3b2fe4741)
+
+### Using the PCB
+
+- Just like for the Sensor module circuit, there is a PCB version of the receiver circuit is also available on our repo
+
+- All module placements are marked on the PCB
+
+- You should only solder female pin headers to the relevant placements and plugin the relevant modules
+
+![Receiver PCB](https://github.com/user-attachments/assets/f8c9eb71-7852-4edd-812f-5455ecbf2c5f)
