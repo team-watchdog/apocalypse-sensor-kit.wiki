@@ -72,7 +72,7 @@ The **Arduino Pro Mini 3.3V 8MHz** development board is an ideal choice for this
 - Measure the total current draw from the battery to ensure proper power efficiency.
 A properly built sensor module should only draw around 10uA of current when it is asleep.
 
-![Sensor circuit](https://github.com/user-attachments/assets/019a6df6-ac01-48df-aa03-bbd95e0f9457)
+![sensor circuit](https://github.com/user-attachments/assets/fac76045-ab44-445b-9d3f-029e759f6cd7)
 
 ### Using PCB
 
