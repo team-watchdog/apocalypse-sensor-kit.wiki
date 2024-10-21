@@ -40,3 +40,7 @@ We welcome contributions to the Apocalypse Sensor Kit project! If you have ideas
 ## License
 
 This project is released under the [MIT License](https://github.com/team-watchdog/apocalypse-sensor-kit/blob/main/LICENSE).
+
+## Acknowledgements
+
+This work was created by Watchdog Sri Lanka (Appendix) as a part of the project Building Tools to Strengthen Pluralist, Inclusive and Fact-based Public Discourse, conducted by LIRNEasia. LIRNEasia (www.lirneasia.net) is a pro-poor, pro-market regional digital policy think tank. The project is conducted in partnership with the Strengthening Social Cohesion and Peace in Sri Lanka (SCOPE) programme, co-funded by the European Union and German Federal Foreign Office. SCOPE is implemented by GIZ in partnership with the Ministry of Justice, Prisons Affairs and Constitutional Reforms.  
