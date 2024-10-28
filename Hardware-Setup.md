@@ -90,8 +90,14 @@ A properly built sensor module should only draw around 10uA of current when it i
 
 - Screw terminals are used for secure connections between the wires from the sensors and the circuit board.
 
+- `J1` is a jumper for disconnecting power from the rest of the circuit. Solder two **male pin headers** in this place. This can be used as `on/off` switch during installations.
+
 ![PCB](https://github.com/user-attachments/assets/590df6ec-c9ed-442d-9054-8182a85b60f5)
 
+
+### PCB wiring diagram
+
+![PCB wiring](https://github.com/user-attachments/assets/df86e46b-8625-407a-8711-3d0b2c12ab46)
 
 ## Sensor Module Enclosure
 
