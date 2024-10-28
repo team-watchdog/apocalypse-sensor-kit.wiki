@@ -92,6 +92,8 @@ A properly built sensor module should only draw around 10uA of current when it i
 
 - `J1` is a jumper for disconnecting power from the rest of the circuit. Solder two **male pin headers** in this place. This can be used as `on/off` switch during installations.
 
+![PCB without modules](https://github.com/user-attachments/assets/7c9f8f81-6869-4c24-92c7-b4dbacfe4ad9)
+
 ![PCB](https://github.com/user-attachments/assets/590df6ec-c9ed-442d-9054-8182a85b60f5)
 
 
